@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>Miguel’s 360 Photo Booth</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url('https://i.imgur.com/62d3G4y.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  text-shadow: 1px 1px 2px black;
+}
+section {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+h1, h2 { text-align: center; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Miguel’s 360 Photo Booth</h1>
+<p style='text-align:center;'>Professional 360 Photo Booth rental for all events.</p>
+</header>
+
+<section>
+<h2>Packages</h2>
+<ul>
+  <li><strong>Basic Package:</strong> 2 Hours – $300</li>
+  <li><strong>Premium Package:</strong> 3 Hours – $400</li>
+  <li><strong>VIP Package:</strong> 4 Hours – $500</li>
+</ul>
+</section>
+
+<section>
+<h2>Props Gallery</h2>
+<p>Example prop images:</p>
+<img src='https://i.imgur.com/zY9ZQ0R.jpeg' width='200'>
+<img src='https://i.imgur.com/E9Qn4BX.jpeg' width='200'>
+</section>
+
+<section>
+<h2>Videos</h2>
+<video width='300' controls>
+  <source src='sample1.mp4' type='video/mp4'>
+</video>
+<video width='300' controls>
+  <source src='sample2.mp4' type='video/mp4'>
+</video>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: ballesmiguel.1202@gmail.com</p>
+<p>Phone: 805-478-2008</p>
+</section>
+
+</body>
+</html>
